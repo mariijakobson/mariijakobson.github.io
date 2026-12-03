@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-02T05:05:53.528Z",
+  "attemptedAt": "2026-12-03T03:48:31.530Z",
   "series": [
     {
       "name": "Nasdaq-100",
@@ -41,8 +41,8 @@
           "close": 27523.76953125
         }
       ],
-      "fetchedAt": "2026-12-02T05:05:53.528Z",
-      "sourceMarketDate": "2026-12-01",
+      "fetchedAt": "2026-12-03T03:48:31.530Z",
+      "sourceMarketDate": "2026-12-02",
       "error": null
     },
     {
@@ -52,10 +52,6 @@
       "color": "#ae7c27",
       "source": "https://finance.yahoo.com/quote/%5EOMX/history/",
       "observations": [
-        {
-          "date": "2026-11-20",
-          "close": 3175.06005859375
-        },
         {
           "date": "2026-11-23",
           "close": 3261.320068359375
@@ -83,10 +79,14 @@
         {
           "date": "2026-12-01",
           "close": 3312.2099609375
+        },
+        {
+          "date": "2026-12-02",
+          "close": 3335.31005859375
         }
       ],
-      "fetchedAt": "2026-12-02T05:05:53.528Z",
-      "sourceMarketDate": "2026-12-01",
+      "fetchedAt": "2026-12-03T03:48:31.530Z",
+      "sourceMarketDate": "2026-12-02",
       "error": null
     },
     {
@@ -96,10 +96,6 @@
       "color": "#b65d64",
       "source": "https://finance.yahoo.com/quote/%5EN225/history/",
       "observations": [
-        {
-          "date": "2026-11-19",
-          "close": 59444.2109375
-        },
         {
           "date": "2026-11-20",
           "close": 56436.6484375
@@ -127,10 +123,14 @@
         {
           "date": "2026-12-01",
           "close": 60355.8515625
+        },
+        {
+          "date": "2026-12-02",
+          "close": 60632.73046875
         }
       ],
-      "fetchedAt": "2026-12-02T05:05:53.528Z",
-      "sourceMarketDate": "2026-12-02",
+      "fetchedAt": "2026-12-03T03:48:31.530Z",
+      "sourceMarketDate": "2026-12-03",
       "error": null
     },
     {
@@ -140,10 +140,6 @@
       "color": "#8171b1",
       "source": "https://finance.yahoo.com/quote/%5ESTOXX50E/history/",
       "observations": [
-        {
-          "date": "2026-11-20",
-          "close": 5941.9501953125
-        },
         {
           "date": "2026-11-23",
           "close": 6074.47021484375
@@ -171,10 +167,14 @@
         {
           "date": "2026-12-01",
           "close": 6137.35986328125
+        },
+        {
+          "date": "2026-12-02",
+          "close": 6210.58984375
         }
       ],
-      "fetchedAt": "2026-12-02T05:05:53.528Z",
-      "sourceMarketDate": "2026-12-01",
+      "fetchedAt": "2026-12-03T03:48:31.530Z",
+      "sourceMarketDate": "2026-12-02",
       "error": null
     },
     {
@@ -217,8 +217,8 @@
           "close": 7404.2001953125
         }
       ],
-      "fetchedAt": "2026-12-02T05:05:53.528Z",
-      "sourceMarketDate": "2026-12-01",
+      "fetchedAt": "2026-12-03T03:48:31.530Z",
+      "sourceMarketDate": "2026-12-02",
       "error": null
     }
   ]

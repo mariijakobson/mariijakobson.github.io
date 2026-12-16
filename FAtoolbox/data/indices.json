@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-16T05:55:58.776Z",
+  "attemptedAt": "2026-12-16T06:58:24.041Z",
   "series": [
     {
       "name": "Nasdaq-100",
@@ -129,7 +129,7 @@
           "close": 58683.55859375
         }
       ],
-      "fetchedAt": "2026-12-16T05:55:58.776Z",
+      "fetchedAt": "2026-12-16T06:58:24.041Z",
       "sourceMarketDate": "2026-12-16",
       "error": null
     },

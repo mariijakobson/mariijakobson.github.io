@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-16T00:21:23.141Z",
+  "attemptedAt": "2026-12-16T05:00:23.056Z",
   "series": [
     {
       "name": "Nasdaq-100",
@@ -43,7 +43,7 @@
       ],
       "fetchedAt": "2026-12-16T00:21:23.141Z",
       "sourceMarketDate": "2026-12-15",
-      "error": null
+      "error": "Daily update failed"
     },
     {
       "name": "OMXS30",
@@ -129,7 +129,7 @@
           "close": 58683.55859375
         }
       ],
-      "fetchedAt": "2026-12-16T00:21:23.141Z",
+      "fetchedAt": "2026-12-16T05:00:23.056Z",
       "sourceMarketDate": "2026-12-16",
       "error": null
     },
@@ -219,7 +219,7 @@
       ],
       "fetchedAt": "2026-12-16T00:21:23.141Z",
       "sourceMarketDate": "2026-12-15",
-      "error": null
+      "error": "Daily update failed"
     }
   ]
 }

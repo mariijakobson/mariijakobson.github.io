@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-16T07:56:52.225Z",
+  "attemptedAt": "2026-12-16T15:23:37.936Z",
   "series": [
     {
       "name": "Nasdaq-100",
@@ -8,10 +8,6 @@
       "color": "#386494",
       "source": "https://finance.yahoo.com/quote/%5ENDX/history/",
       "observations": [
-        {
-          "date": "2026-12-03",
-          "close": 27610.990234375
-        },
         {
           "date": "2026-12-04",
           "close": 26895.390625
@@ -39,11 +35,15 @@
         {
           "date": "2026-12-14",
           "close": 25951.630859375
+        },
+        {
+          "date": "2026-12-15",
+          "close": 25728.48046875
         }
       ],
-      "fetchedAt": "2026-12-16T00:21:23.141Z",
-      "sourceMarketDate": "2026-12-15",
-      "error": "Daily update failed"
+      "fetchedAt": "2026-12-16T15:23:37.936Z",
+      "sourceMarketDate": "2026-12-16",
+      "error": null
     },
     {
       "name": "OMXS30",
@@ -52,10 +52,6 @@
       "color": "#ae7c27",
       "source": "https://finance.yahoo.com/quote/%5EOMX/history/",
       "observations": [
-        {
-          "date": "2026-12-03",
-          "close": 3362.47998046875
-        },
         {
           "date": "2026-12-04",
           "close": 3359.2099609375
@@ -83,11 +79,15 @@
         {
           "date": "2026-12-14",
           "close": 3291.610107421875
+        },
+        {
+          "date": "2026-12-15",
+          "close": 3247.02001953125
         }
       ],
-      "fetchedAt": "2026-12-15T05:02:33.182Z",
-      "sourceMarketDate": "2026-12-14",
-      "error": "Daily update failed"
+      "fetchedAt": "2026-12-16T15:23:37.936Z",
+      "sourceMarketDate": "2026-12-16",
+      "error": null
     },
     {
       "name": "Nikkei 225",
@@ -131,7 +131,7 @@
       ],
       "fetchedAt": "2026-12-16T07:56:52.225Z",
       "sourceMarketDate": "2026-12-16",
-      "error": null
+      "error": "Daily update failed"
     },
     {
       "name": "EURO STOXX 50",
@@ -140,10 +140,6 @@
       "color": "#8171b1",
       "source": "https://finance.yahoo.com/quote/%5ESTOXX50E/history/",
       "observations": [
-        {
-          "date": "2026-12-03",
-          "close": 6221.009765625
-        },
         {
           "date": "2026-12-04",
           "close": 6201.5400390625
@@ -171,11 +167,15 @@
         {
           "date": "2026-12-14",
           "close": 6075.14990234375
+        },
+        {
+          "date": "2026-12-15",
+          "close": 6008.2998046875
         }
       ],
-      "fetchedAt": "2026-12-15T05:02:33.182Z",
-      "sourceMarketDate": "2026-12-14",
-      "error": "Daily update failed"
+      "fetchedAt": "2026-12-16T15:23:37.936Z",
+      "sourceMarketDate": "2026-12-16",
+      "error": null
     },
     {
       "name": "S&P 500",
@@ -184,10 +184,6 @@
       "color": "#278679",
       "source": "https://finance.yahoo.com/quote/%5EGSPC/history/",
       "observations": [
-        {
-          "date": "2026-12-03",
-          "close": 7405.97998046875
-        },
         {
           "date": "2026-12-04",
           "close": 7297.06982421875
@@ -215,11 +211,15 @@
         {
           "date": "2026-12-14",
           "close": 6984.580078125
+        },
+        {
+          "date": "2026-12-15",
+          "close": 6893.4599609375
         }
       ],
-      "fetchedAt": "2026-12-16T00:21:23.141Z",
-      "sourceMarketDate": "2026-12-15",
-      "error": "Daily update failed"
+      "fetchedAt": "2026-12-16T15:23:37.936Z",
+      "sourceMarketDate": "2026-12-16",
+      "error": null
     }
   ]
 }

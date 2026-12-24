@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-24T05:00:05.934Z",
+  "attemptedAt": "2026-12-24T11:28:00.856Z",
   "series": [
     {
       "name": "Nasdaq-100",
@@ -41,7 +41,7 @@
           "close": 27865.0390625
         }
       ],
-      "fetchedAt": "2026-12-24T05:00:05.934Z",
+      "fetchedAt": "2026-12-24T11:28:00.856Z",
       "sourceMarketDate": "2026-12-23",
       "error": null
     },
@@ -85,7 +85,7 @@
           "close": 3364.909912109375
         }
       ],
-      "fetchedAt": "2026-12-24T05:00:05.934Z",
+      "fetchedAt": "2026-12-24T11:28:00.856Z",
       "sourceMarketDate": "2026-12-23",
       "error": null
     },
@@ -129,7 +129,7 @@
           "close": 60196.62890625
         }
       ],
-      "fetchedAt": "2026-12-24T05:00:05.934Z",
+      "fetchedAt": "2026-12-24T11:28:00.856Z",
       "sourceMarketDate": "2026-12-24",
       "error": null
     },
@@ -173,8 +173,8 @@
           "close": 6241.5
         }
       ],
-      "fetchedAt": "2026-12-24T05:00:05.934Z",
-      "sourceMarketDate": "2026-12-23",
+      "fetchedAt": "2026-12-24T11:28:00.856Z",
+      "sourceMarketDate": "2026-12-24",
       "error": null
     },
     {
@@ -217,7 +217,7 @@
           "close": 7378.43994140625
         }
       ],
-      "fetchedAt": "2026-12-24T05:00:05.934Z",
+      "fetchedAt": "2026-12-24T11:28:00.856Z",
       "sourceMarketDate": "2026-12-23",
       "error": null
     }

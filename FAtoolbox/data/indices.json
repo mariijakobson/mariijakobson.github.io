@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-28T05:02:12.415Z",
+  "attemptedAt": "2026-12-28T13:04:40.724Z",
   "series": [
     {
       "name": "Nasdaq-100",
@@ -41,7 +41,7 @@
           "close": 28003.509765625
         }
       ],
-      "fetchedAt": "2026-12-28T05:02:12.415Z",
+      "fetchedAt": "2026-12-28T13:04:40.724Z",
       "sourceMarketDate": "2026-12-24",
       "error": null
     },
@@ -85,8 +85,8 @@
           "close": 3364.909912109375
         }
       ],
-      "fetchedAt": "2026-12-28T05:02:12.415Z",
-      "sourceMarketDate": "2026-12-23",
+      "fetchedAt": "2026-12-28T13:04:40.724Z",
+      "sourceMarketDate": "2026-12-28",
       "error": null
     },
     {
@@ -129,7 +129,7 @@
           "close": 60245.0390625
         }
       ],
-      "fetchedAt": "2026-12-28T05:02:12.415Z",
+      "fetchedAt": "2026-12-28T13:04:40.724Z",
       "sourceMarketDate": "2026-12-28",
       "error": null
     },
@@ -175,7 +175,7 @@
       ],
       "fetchedAt": "2026-12-28T05:02:12.415Z",
       "sourceMarketDate": "2026-12-24",
-      "error": null
+      "error": "Daily update failed"
     },
     {
       "name": "S&P 500",
@@ -217,7 +217,7 @@
           "close": 7430.93017578125
         }
       ],
-      "fetchedAt": "2026-12-28T05:02:12.415Z",
+      "fetchedAt": "2026-12-28T13:04:40.724Z",
       "sourceMarketDate": "2026-12-24",
       "error": null
     }
